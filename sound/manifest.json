@@ -50,6 +50,12 @@
    "sha256": "23aac524fe17c32978224d7a66be36b57866d9ab571dd184ae2278e866f588eb"
   },
   {
+   "file": "voice_96a4a7eb.pak",
+   "kind": "voice",
+   "bytes": 46265,
+   "sha256": "96a4a7ebcc0ede34b082470ab20fa2c82e65eb47b1fc02642c24ca08ef497fe1"
+  },
+  {
    "file": "voice_mp3_e9f1c622.pak",
    "kind": "voice",
    "bytes": 8157308,
@@ -160,7 +166,14 @@
    "bytes": 290866,
    "sha256": "94f9afad7216c3b3aa09639c35f18315448a4183022cf3e7ae197dcbb34bb895",
    "codec": "mp3"
+  },
+  {
+   "file": "voice_mp3_8b69dc74.pak",
+   "kind": "voice",
+   "bytes": 180914,
+   "sha256": "8b69dc74062990dea4274a9dd29b669a93918bd6729cfb6af367a5a4bfb00bb6",
+   "codec": "mp3"
   }
  ],
- "total": 28908670
+ "total": 28954935
 }
