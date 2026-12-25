@@ -96,19 +96,22 @@
   ]
  },
  "knights": {
-  "file": "knights.mp3?v=50b27fc8",
-  "ogg": "knights.ogg?v=f63d3ffb",
-  "bytes": 3706412,
-  "obytes": 1635465,
-  "gain": 0.378,
-  "dur": 231.6,
+  "file": "knights.mp3?v=a9df8b19",
+  "ogg": "knights.ogg?v=c28a0b8a",
+  "bytes": 3728684,
+  "obytes": 1530861,
+  "gain": 0.461,
+  "dur": 232.98,
   "grid": [
-   0.432,
-   2.1246
+   0.345,
+   2.1242
   ],
   "loop": [
-   125.814,
-   210.77
+   51.302,
+   210.636
+  ],
+  "entries": [
+   155.416
   ]
  },
  "ironstorm": {
@@ -281,6 +284,25 @@
   "loop": [
    13.139,
    39.263
+  ]
+ },
+ "heavywaves": {
+  "file": "heavywaves.mp3?v=dcbfb988",
+  "ogg": "heavywaves.ogg?v=4a3d4707",
+  "bytes": 4186412,
+  "obytes": 1626549,
+  "gain": 0.357,
+  "dur": 261.6,
+  "grid": [
+   0.151,
+   3.2
+  ],
+  "loop": [
+   57.751,
+   236.951
+  ],
+  "entries": [
+   144.151
   ]
  }
 }

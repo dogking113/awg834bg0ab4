@@ -2,10 +2,10 @@
  "ver": 1,
  "parts": [
   {
-   "file": "sfx_1cbb1c48.pak",
+   "file": "sfx_639c9932.pak",
    "kind": "sfx",
-   "bytes": 2897708,
-   "sha256": "1cbb1c4805b84fe4b056b5bd614a05080b2cf0824d379aa2c079e52d38902ca9"
+   "bytes": 3468394,
+   "sha256": "639c99324e8c71f64142d052cd48e3a4d6738c49d523845521d084f2e23b2264"
   },
   {
    "file": "voice_a5061146.pak",
@@ -292,5 +292,5 @@
    "codec": "mp3"
   }
  ],
- "total": 29656388
+ "total": 30227074
 }
